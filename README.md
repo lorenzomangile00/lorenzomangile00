@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">🖥️ Cursando Desenvolvimento de SIstemas no SENAI<br>🧩 Certificado em IA-900<br>📚 Em processo de cetificação em inglês na FIsk<br>🥋 Ex-Judoca</p>
+<p align="left">🖥️ Cursando Desenvolvimento de Sistemas no SENAI<br>🧩 Certificado em IA-900<br>📚 Em processo de cetificação em inglês na FIsk<br>🥋 Ex-Judoca</p>
 
 ###
 
