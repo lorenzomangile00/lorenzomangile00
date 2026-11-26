@@ -1,4 +1,4 @@
-<h1 align="left">Olá , sejam bem-vindos(as)!! 😛</h1>
+<h1 align="left">Olá , sejam bem-vindos(as)!! </h1>
 
 ###
 
